@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configuration": [
+        {
+            "name": "Run Java GUI (Gradle)",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "com.visualizer.MainApp",
+            "projectName": "java-gui"
+        }
+    ]
+}
